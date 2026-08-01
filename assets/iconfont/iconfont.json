@@ -1,0 +1,618 @@
+{
+  "id": "4650967",
+  "name": "face",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "宝秤农资app表情包",
+  "glyphs": [
+    {
+      "icon_id": "18708835",
+      "name": "销控表",
+      "font_class": "xiaokongbiao",
+      "unicode": "e710",
+      "unicode_decimal": 59152
+    },
+    {
+      "icon_id": "11887362",
+      "name": "业绩审核",
+      "font_class": "yejishenhe",
+      "unicode": "e645",
+      "unicode_decimal": 58949
+    },
+    {
+      "icon_id": "3290839",
+      "name": "销售管理",
+      "font_class": "yingyongicon_huaban",
+      "unicode": "e6e9",
+      "unicode_decimal": 59113
+    },
+    {
+      "icon_id": "6240905",
+      "name": "客户",
+      "font_class": "ziyuan",
+      "unicode": "e619",
+      "unicode_decimal": 58905
+    },
+    {
+      "icon_id": "38803157",
+      "name": "待审核",
+      "font_class": "daishenhe",
+      "unicode": "e725",
+      "unicode_decimal": 59173
+    },
+    {
+      "icon_id": "38803160",
+      "name": "已审核",
+      "font_class": "yishenhe",
+      "unicode": "e726",
+      "unicode_decimal": 59174
+    },
+    {
+      "icon_id": "9982101",
+      "name": "供应商",
+      "font_class": "gongyingshang",
+      "unicode": "e6dd",
+      "unicode_decimal": 59101
+    },
+    {
+      "icon_id": "1277206",
+      "name": "供应商管理",
+      "font_class": "4",
+      "unicode": "e618",
+      "unicode_decimal": 58904
+    },
+    {
+      "icon_id": "13362441",
+      "name": "库存预警",
+      "font_class": "kucunyujing",
+      "unicode": "e67d",
+      "unicode_decimal": 59005
+    },
+    {
+      "icon_id": "38317253",
+      "name": "商品_商品管理",
+      "font_class": "shangpin_shangpinguanli",
+      "unicode": "e7cf",
+      "unicode_decimal": 59343
+    },
+    {
+      "icon_id": "6443199",
+      "name": "缺货上报",
+      "font_class": "quehuoshangbao",
+      "unicode": "e666",
+      "unicode_decimal": 58982
+    },
+    {
+      "icon_id": "19751935",
+      "name": "产品销售统计",
+      "font_class": "chanpinxiaoshoutongji",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "34310697",
+      "name": "销售统计",
+      "font_class": "xiaoshoutongji",
+      "unicode": "e68e",
+      "unicode_decimal": 59022
+    },
+    {
+      "icon_id": "38886834",
+      "name": "库存统计",
+      "font_class": "kucuntongji",
+      "unicode": "e81a",
+      "unicode_decimal": 59418
+    },
+    {
+      "icon_id": "3411237",
+      "name": "审核",
+      "font_class": "shenhe",
+      "unicode": "e615",
+      "unicode_decimal": 58901
+    },
+    {
+      "icon_id": "5094116",
+      "name": "审核",
+      "font_class": "shenhe2",
+      "unicode": "e617",
+      "unicode_decimal": 58903
+    },
+    {
+      "icon_id": "30125338",
+      "name": "操作指引",
+      "font_class": "caozuozhiyin1",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    },
+    {
+      "icon_id": "6731679",
+      "name": "数据仓库",
+      "font_class": "shujucangku",
+      "unicode": "e69d",
+      "unicode_decimal": 59037
+    },
+    {
+      "icon_id": "5532539",
+      "name": "editor-bold",
+      "font_class": "editor-bold",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "5532544",
+      "name": "editor-image",
+      "font_class": "editor-image",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "5532545",
+      "name": "editor-align-justify",
+      "font_class": "editor-align-justify",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    },
+    {
+      "icon_id": "5532546",
+      "name": "editor-align-left",
+      "font_class": "editor-align-left",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    },
+    {
+      "icon_id": "5532549",
+      "name": "editor-italic",
+      "font_class": "editor-italic",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "5532555",
+      "name": "editor-align-center",
+      "font_class": "editor-align-center",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "5532804",
+      "name": "editor-align-right",
+      "font_class": "editor-align-right",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "8286487",
+      "name": "订单结算",
+      "font_class": "dingdanjiesuan",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "21485388",
+      "name": "fenxiao_pc-推广员",
+      "font_class": "fenxiao_pc-tuiguangyuan",
+      "unicode": "e676",
+      "unicode_decimal": 58998
+    },
+    {
+      "icon_id": "39251882",
+      "name": "出入库报表",
+      "font_class": "churukubaobiao",
+      "unicode": "e66d",
+      "unicode_decimal": 58989
+    },
+    {
+      "icon_id": "26207567",
+      "name": "附件",
+      "font_class": "fujian",
+      "unicode": "e68b",
+      "unicode_decimal": 59019
+    },
+    {
+      "icon_id": "42230132",
+      "name": "vip-fill",
+      "font_class": "vip-fill",
+      "unicode": "e7f5",
+      "unicode_decimal": 59381
+    },
+    {
+      "icon_id": "782361",
+      "name": "客服",
+      "font_class": "kefu",
+      "unicode": "e658",
+      "unicode_decimal": 58968
+    },
+    {
+      "icon_id": "6626329",
+      "name": "客服",
+      "font_class": "kefu2",
+      "unicode": "e642",
+      "unicode_decimal": 58946
+    },
+    {
+      "icon_id": "3635304",
+      "name": "其他",
+      "font_class": "qita",
+      "unicode": "e664",
+      "unicode_decimal": 58980
+    },
+    {
+      "icon_id": "14586873",
+      "name": "文档文件夹",
+      "font_class": "wendangwenjianjia",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "27228438",
+      "name": "视频",
+      "font_class": "shipin",
+      "unicode": "e696",
+      "unicode_decimal": 59030
+    },
+    {
+      "icon_id": "41918501",
+      "name": "音频",
+      "font_class": "yinpin",
+      "unicode": "e652",
+      "unicode_decimal": 58962
+    },
+    {
+      "icon_id": "38380934",
+      "name": "ic_cashier_rec@1x",
+      "font_class": "a-ic_cashier_rec1x",
+      "unicode": "e6ee",
+      "unicode_decimal": 59118
+    },
+    {
+      "icon_id": "38684578",
+      "name": "ic_registration@1x",
+      "font_class": "a-ic_registration1x",
+      "unicode": "e70d",
+      "unicode_decimal": 59149
+    },
+    {
+      "icon_id": "38685539",
+      "name": "ic_save@1x (1)",
+      "font_class": "a-ic_save1x1",
+      "unicode": "e714",
+      "unicode_decimal": 59156
+    },
+    {
+      "icon_id": "39311398",
+      "name": "information",
+      "font_class": "information",
+      "unicode": "e729",
+      "unicode_decimal": 59177
+    },
+    {
+      "icon_id": "39311401",
+      "name": "delivery",
+      "font_class": "delivery",
+      "unicode": "e72a",
+      "unicode_decimal": 59178
+    },
+    {
+      "icon_id": "4797188",
+      "name": "定位",
+      "font_class": "adress",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "14473529",
+      "name": "权限",
+      "font_class": "quanxian",
+      "unicode": "e667",
+      "unicode_decimal": 58983
+    },
+    {
+      "icon_id": "40815927",
+      "name": "委外价格单",
+      "font_class": "weiwaijiagedan",
+      "unicode": "e703",
+      "unicode_decimal": 59139
+    },
+    {
+      "icon_id": "19488438",
+      "name": "移除",
+      "font_class": "xingzhuangjiehe",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "29028254",
+      "name": "员工管理",
+      "font_class": "yuangongguanli",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "10182077",
+      "name": "特殊订单",
+      "font_class": "teshudingdan",
+      "unicode": "e650",
+      "unicode_decimal": 58960
+    },
+    {
+      "icon_id": "22722637",
+      "name": "icon-会员等级管理",
+      "font_class": "icon-huiyuandengjiguanli",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "17377835",
+      "name": "常用功能-商品管理",
+      "font_class": "changyonggongneng-shangpinguanli",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "12346084",
+      "name": "会务申请",
+      "font_class": "huiwushenqing",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "24732541",
+      "name": "切换",
+      "font_class": "qiehuan1",
+      "unicode": "ecac",
+      "unicode_decimal": 60588
+    },
+    {
+      "icon_id": "5521926",
+      "name": "优惠券",
+      "font_class": "youhuiquan1",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "1277226",
+      "name": "订单管理",
+      "font_class": "6",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "8797756",
+      "name": "商品管理",
+      "font_class": "shangpinguanli",
+      "unicode": "e61c",
+      "unicode_decimal": 58908
+    },
+    {
+      "icon_id": "25421403",
+      "name": "默认",
+      "font_class": "moren",
+      "unicode": "e6a4",
+      "unicode_decimal": 59044
+    },
+    {
+      "icon_id": "2235691",
+      "name": "客户管理",
+      "font_class": "kehuguanli1",
+      "unicode": "e614",
+      "unicode_decimal": 58900
+    },
+    {
+      "icon_id": "4072424",
+      "name": "营销",
+      "font_class": "yingxiao",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    },
+    {
+      "icon_id": "9982142",
+      "name": "订单",
+      "font_class": "dingdan2",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "21394439",
+      "name": "商品",
+      "font_class": "shangpin",
+      "unicode": "f4f3",
+      "unicode_decimal": 62707
+    },
+    {
+      "icon_id": "21459771",
+      "name": "Quota容量申请_申请_蓝白_默认.svg",
+      "font_class": "Quotarongliangshenqing_shenqing_lanbai_morensvg",
+      "unicode": "e61b",
+      "unicode_decimal": 58907
+    },
+    {
+      "icon_id": "22436614",
+      "name": "改等级",
+      "font_class": "dengji",
+      "unicode": "e63c",
+      "unicode_decimal": 58940
+    },
+    {
+      "icon_id": "35046108",
+      "name": "等级",
+      "font_class": "dengji1",
+      "unicode": "e700",
+      "unicode_decimal": 59136
+    },
+    {
+      "icon_id": "40749586",
+      "name": "客户管理",
+      "font_class": "kehuguanli2",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "8286493",
+      "name": "我的客户",
+      "font_class": "wodekehu",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "13211505",
+      "name": "分享APP",
+      "font_class": "fenxiangAPP1",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "580060",
+      "name": "帮助中心",
+      "font_class": "bangzhuzhongxin",
+      "unicode": "e78f",
+      "unicode_decimal": 59279
+    },
+    {
+      "icon_id": "1167177",
+      "name": "认证",
+      "font_class": "renzheng",
+      "unicode": "e63f",
+      "unicode_decimal": 58943
+    },
+    {
+      "icon_id": "4485676",
+      "name": "设置",
+      "font_class": "shezhi",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "7309454",
+      "name": "右边",
+      "font_class": "xiabian",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "8165555",
+      "name": "右边",
+      "font_class": "youbian",
+      "unicode": "e61a",
+      "unicode_decimal": 58906
+    },
+    {
+      "icon_id": "8652826",
+      "name": "物流",
+      "font_class": "wuliu",
+      "unicode": "e64a",
+      "unicode_decimal": 58954
+    },
+    {
+      "icon_id": "11372737",
+      "name": "优惠券",
+      "font_class": "youhuiquan",
+      "unicode": "e8c0",
+      "unicode_decimal": 59584
+    },
+    {
+      "icon_id": "14130416",
+      "name": "右边",
+      "font_class": "youbian1",
+      "unicode": "e690",
+      "unicode_decimal": 59024
+    },
+    {
+      "icon_id": "17542182",
+      "name": "我的-我的收货地址",
+      "font_class": "wode-wodeshouhuodizhi",
+      "unicode": "e644",
+      "unicode_decimal": 58948
+    },
+    {
+      "icon_id": "25011061",
+      "name": "53推广码",
+      "font_class": "a-53tuiguangma",
+      "unicode": "e6dc",
+      "unicode_decimal": 59100
+    },
+    {
+      "icon_id": "654155",
+      "name": "选中",
+      "font_class": "xuanzhong",
+      "unicode": "e613",
+      "unicode_decimal": 58899
+    },
+    {
+      "icon_id": "9874471",
+      "name": "KHCFDC_单选未选中",
+      "font_class": "danxuanweixuanzhong",
+      "unicode": "e6c9",
+      "unicode_decimal": 59081
+    },
+    {
+      "icon_id": "4942660",
+      "name": "时间",
+      "font_class": "shijian",
+      "unicode": "e61d",
+      "unicode_decimal": 58909
+    },
+    {
+      "icon_id": "11519434",
+      "name": "分类",
+      "font_class": "fenlei",
+      "unicode": "e733",
+      "unicode_decimal": 59187
+    },
+    {
+      "icon_id": "1472558",
+      "name": "加（树）",
+      "font_class": "jiashu",
+      "unicode": "e63d",
+      "unicode_decimal": 58941
+    },
+    {
+      "icon_id": "6172052",
+      "name": "待收货",
+      "font_class": "daishouhuo1",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "8249816",
+      "name": "待签收",
+      "font_class": "daiqianshou1",
+      "unicode": "e6ed",
+      "unicode_decimal": 59117
+    },
+    {
+      "icon_id": "23171579",
+      "name": "待签收",
+      "font_class": "daiqianshou2",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "738238",
+      "name": "搜索",
+      "font_class": "sousuo",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "7316190",
+      "name": "订单",
+      "font_class": "dingdan",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "7585832",
+      "name": "发送失败",
+      "font_class": "fasongshibai",
+      "unicode": "e764",
+      "unicode_decimal": 59236
+    },
+    {
+      "icon_id": "40542396",
+      "name": "加载中",
+      "font_class": "jiazaizhong",
+      "unicode": "e65d",
+      "unicode_decimal": 58973
+    }
+  ]
+}

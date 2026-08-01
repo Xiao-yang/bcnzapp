@@ -1,0 +1,50 @@
+$prefix: 'bc-';
+
+@for $i from 1 through 10 {
+  .#{$prefix}line-#{$i} {
+	  overflow: hidden;
+	      word-break: break-all;
+	      text-overflow: ellipsis;
+	      display: -webkit-box;
+	      -webkit-box-orient: vertical;
+    -webkit-line-clamp: $i;
+  }
+}
+
+.#{$prefix}must::before {
+		content: "*";
+		display: inline-block;
+		padding-right: 5px;
+		color: #f00;
+}
+
+// 其他
+.#{$prefix}must {
+  &::before {
+    content: '*';
+    color: #f00;
+    padding-right: 6rpx;
+	position: absolute;
+	top: 110rpx;
+	left: 25rpx;
+  }
+}
+
+// 其他
+.#{$prefix}musts {
+  &::before {
+    content: '*';
+    color: #f00;
+    padding-right: 0rpx;
+  }
+}
+
+.#{$prefix}must-form {
+  &::before {
+    content: '*';
+    color: #f00;
+    padding-right: 0rpx;
+	position: absolute;
+	left: 28rpx;
+  }
+}

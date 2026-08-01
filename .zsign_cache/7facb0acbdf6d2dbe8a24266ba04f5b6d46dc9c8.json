@@ -1,0 +1,154 @@
+
+{
+	"bid" : "io.dcloud.baochengnz",
+	"bver" : "1445",
+	"changed" : 
+	[
+		"Frameworks/libswiftAVFoundation.dylib",
+		"Frameworks/libswiftCore.dylib",
+		"Frameworks/libswiftCoreAudio.dylib",
+		"Frameworks/libswiftCoreFoundation.dylib",
+		"Frameworks/libswiftCoreGraphics.dylib",
+		"Frameworks/libswiftCoreImage.dylib",
+		"Frameworks/libswiftCoreMedia.dylib",
+		"Frameworks/libswiftDarwin.dylib",
+		"Frameworks/libswiftDispatch.dylib",
+		"Frameworks/libswiftFoundation.dylib",
+		"Frameworks/libswiftMetal.dylib",
+		"Frameworks/libswiftNetwork.dylib",
+		"Frameworks/libswiftObjectiveC.dylib",
+		"Frameworks/libswiftos.dylib",
+		"Frameworks/libswiftQuartzCore.dylib",
+		"Frameworks/libswiftsimd.dylib",
+		"Frameworks/libswiftUIKit.dylib",
+		"Frameworks/AppAuth.framework/_CodeSignature/CodeResources",
+		"Frameworks/AppAuth.framework/AppAuth",
+		"Frameworks/DCloudUTSExtAPI.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCloudUTSExtAPI.framework/DCloudUTSExtAPI",
+		"Frameworks/DCloudUTSFoundation.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCloudUTSFoundation.framework/DCloudUTSFoundation",
+		"Frameworks/DCUniBase.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCUniBase.framework/DCUniBase",
+		"Frameworks/GoogleSignIn.framework/_CodeSignature/CodeResources",
+		"Frameworks/GoogleSignIn.framework/GoogleSignIn",
+		"Frameworks/GTMAppAuth.framework/_CodeSignature/CodeResources",
+		"Frameworks/GTMAppAuth.framework/GTMAppAuth",
+		"Frameworks/GTMSessionFetcher.framework/_CodeSignature/CodeResources",
+		"Frameworks/GTMSessionFetcher.framework/GTMSessionFetcher",
+		"Frameworks/KSAdSDK.framework/_CodeSignature/CodeResources",
+		"Frameworks/KSAdSDK.framework/KSAdSDK",
+		"Frameworks/UPLiveSDKDll.framework/_CodeSignature/CodeResources",
+		"Frameworks/UPLiveSDKDll.framework/UPLiveSDKDll",
+		"embedded.mobileprovision"
+	],
+	"exec" : "HBuilder",
+	"files" : 
+	[
+		"Frameworks/libswiftAVFoundation.dylib",
+		"Frameworks/libswiftCore.dylib",
+		"Frameworks/libswiftCoreAudio.dylib",
+		"Frameworks/libswiftCoreFoundation.dylib",
+		"Frameworks/libswiftCoreGraphics.dylib",
+		"Frameworks/libswiftCoreImage.dylib",
+		"Frameworks/libswiftCoreMedia.dylib",
+		"Frameworks/libswiftDarwin.dylib",
+		"Frameworks/libswiftDispatch.dylib",
+		"Frameworks/libswiftFoundation.dylib",
+		"Frameworks/libswiftMetal.dylib",
+		"Frameworks/libswiftNetwork.dylib",
+		"Frameworks/libswiftObjectiveC.dylib",
+		"Frameworks/libswiftos.dylib",
+		"Frameworks/libswiftQuartzCore.dylib",
+		"Frameworks/libswiftsimd.dylib",
+		"Frameworks/libswiftUIKit.dylib"
+	],
+	"folders" : 
+	[
+		
+		{
+			"bid" : "org.cocoapods.AppAuth",
+			"bver" : "1",
+			"exec" : "AppAuth",
+			"path" : "Frameworks/AppAuth.framework",
+			"sha1" : "ND8tP74JKYCK+NiKTnize+i4gyM=",
+			"sha2" : "Gdz+15Ri2J85z+pri6JvJRuc2RAn1xHE4UMg2TEKK7I="
+		},
+		
+		{
+			"bid" : "io.dcloud.uts.extAPI",
+			"bver" : "1",
+			"exec" : "DCloudUTSExtAPI",
+			"path" : "Frameworks/DCloudUTSExtAPI.framework",
+			"sha1" : "SsnCvJeUo/+dqQft97+TsndBLJQ=",
+			"sha2" : "7OmFceB4iexEREJNyZw8HxhX5oaMkuMi5JZNxplpr98="
+		},
+		
+		{
+			"bid" : "io.dcloud.DCloudUTSFoundationUniMP",
+			"bver" : "1",
+			"exec" : "DCloudUTSFoundation",
+			"path" : "Frameworks/DCloudUTSFoundation.framework",
+			"sha1" : "Gvr61zoQTlQRm28bDGCBYWJ5j3o=",
+			"sha2" : "nR/OUEALLvxPWzlPgdZO14qI2B+m7YHsGOixjKJ/DSo="
+		},
+		
+		{
+			"bid" : "io.dcloud.DCUniBaseUniMP",
+			"bver" : "1",
+			"exec" : "DCUniBase",
+			"path" : "Frameworks/DCUniBase.framework",
+			"sha1" : "jM4z/5EYIwaohHwzmehBeDoDlFQ=",
+			"sha2" : "a9CbmOUqf8axP7xQY7mRh3NRAGklYmzVZKwjOWpQ5iI="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GoogleSignIn",
+			"bver" : "1",
+			"exec" : "GoogleSignIn",
+			"path" : "Frameworks/GoogleSignIn.framework",
+			"sha1" : "Ol0QYalGrYo1N0zVIicsXCsgLm4=",
+			"sha2" : "ABZvzfeD2OBWGprzrkgQCgnbn7+7yPWQgsQyf7/kfw4="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GTMAppAuth",
+			"bver" : "1",
+			"exec" : "GTMAppAuth",
+			"path" : "Frameworks/GTMAppAuth.framework",
+			"sha1" : "g0XH3aSl6KVxVQdYM3ZDhVYpOxM=",
+			"sha2" : "NVY1j4MHBM73FUdP3v/wq3D5gpDuboUc6FKXhEKc3oQ="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GTMSessionFetcher",
+			"bver" : "1",
+			"exec" : "GTMSessionFetcher",
+			"path" : "Frameworks/GTMSessionFetcher.framework",
+			"sha1" : "7ywus4u1XOCnaIAGLf7wqJMNRN4=",
+			"sha2" : "z7dVrFBiMvRPsDleBp60hE/fOqLoDq50ONL2VnvhO90="
+		},
+		
+		{
+			"bid" : "org.cocoapods.KSAdSDK",
+			"bver" : "1",
+			"exec" : "KSAdSDK",
+			"path" : "Frameworks/KSAdSDK.framework",
+			"sha1" : "4HXIunYJm4qhv7HBJkDJdUW8f0g=",
+			"sha2" : "2EBd2Y98iboXSYQKeMSV7JEWbZqvMFLSqnLNm9RNACg="
+		},
+		
+		{
+			"bid" : "upyun.UPLiveSDKDll",
+			"bver" : "1",
+			"exec" : "UPLiveSDKDll",
+			"path" : "Frameworks/UPLiveSDKDll.framework",
+			"sha1" : "9ptoKpCP6CY3FmnLi23Q+jvoi7c=",
+			"sha2" : "rFhl5jJHqlgZQGVpjM6Punk8/08j/bnaPAhh3+4Ydow="
+		}
+	],
+	"name" : "HBuilder",
+	"path" : "/",
+	"root" : "C:\\Users\\admin\\AppData\\Local\\Temp\\HbuilderXSignture/Payload/HBuilder.app",
+	"sha1" : "KMd9sEnTXcI6XyhOHvd0/Btcn20=",
+	"sha2" : "VoLTm3PNmwEsQQi/QkePMCBDsBuKvy+ly/2AHAUMC6I="
+}
